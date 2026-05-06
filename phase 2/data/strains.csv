@@ -1,0 +1,26 @@
+id,name,type,thc,cbd,terp1,terp2,terp3,goal_relaxation,goal_sleep,goal_pain_relief,goal_focus,goal_mood_support,anxiety_risk,onset,duration,method,beginner_friendly
+1,Northern Lights,indica,18,1,myrcene,caryophyllene,pinene,9,10,7,2,6,2,fast,medium,smoking,yes
+2,Blue Dream,hybrid,19,2,myrcene,pinene,limonene,6,4,5,8,8,5,fast,medium,vaping,yes
+3,Granddaddy Purple,indica,21,0.5,myrcene,caryophyllene,linalool,9,10,8,1,6,3,fast,long,smoking,no
+4,ACDC,hybrid,6,12,myrcene,pinene,caryophyllene,7,6,7,5,7,1,medium,medium,tincture,yes
+5,Jack Herer,sativa,20,1,terpinolene,pinene,limonene,4,2,4,9,8,6,fast,medium,smoking,no
+6,Harlequin,hybrid,8,10,myrcene,pinene,caryophyllene,7,6,6,5,7,1,medium,medium,tincture,yes
+7,Bubba Kush,indica,19,1,myrcene,caryophyllene,linalool,9,9,7,1,6,3,fast,long,smoking,no
+8,Sour Diesel,sativa,22,1,limonene,caryophyllene,terpinolene,3,1,4,9,7,7,fast,medium,vaping,no
+9,Purple Punch,indica,20,0.5,myrcene,linalool,caryophyllene,9,9,6,1,7,3,slow,long,edible,no
+10,Canna Tonic,hybrid,7,9,myrcene,pinene,caryophyllene,7,6,6,6,7,1,medium,medium,tincture,yes
+11,Wedding Cake,hybrid,22,0.3,limonene,caryophyllene,myrcene,8,7,6,4,8,5,fast,long,smoking,no
+12,Gelato,hybrid,21,0.2,limonene,caryophyllene,linalool,7,6,5,6,8,5,fast,medium,vaping,no
+13,Zkittlez,indica,17,1,myrcene,linalool,limonene,8,8,6,3,9,2,slow,long,edible,yes
+14,Durban Poison,sativa,20,0.5,terpinolene,pinene,limonene,3,1,3,10,7,6,fast,medium,smoking,no
+15,Ice Cream Cake,indica,21,0.4,myrcene,caryophyllene,linalool,9,9,7,1,7,4,slow,long,edible,no
+16,Lemon Haze,sativa,18,0.3,limonene,terpinolene,pinene,4,2,4,9,8,5,fast,medium,vaping,yes
+17,OG Kush,hybrid,20,0.2,myrcene,limonene,caryophyllene,8,7,6,5,8,6,fast,medium,smoking,no
+18,Charlotte's Web,hybrid,5,15,myrcene,pinene,caryophyllene,7,6,8,5,6,1,medium,long,tincture,yes
+19,Do Si Dos,indica,23,0.1,linalool,caryophyllene,limonene,9,8,6,2,7,5,fast,long,smoking,no
+20,Maui Wowie,sativa,17,0.3,limonene,pinene,terpinolene,4,2,3,9,8,4,fast,medium,vaping,yes
+21,Relief Balm CBD,hybrid,0,20,linalool,myrcene,caryophyllene,6,5,9,1,4,0,slow,medium,topical,yes
+22,Calm Gummies,hybrid,10,5,linalool,myrcene,caryophyllene,8,7,6,2,7,2,slow,long,edible,yes
+23,Focus Tincture,sativa,8,8,pinene,limonene,caryophyllene,3,2,4,9,7,2,medium,medium,tincture,yes
+24,Deep Rest Chew,indica,12,4,myrcene,linalool,caryophyllene,8,9,6,1,6,2,slow,long,edible,yes
+25,Daylight Vape,sativa,16,1,limonene,pinene,terpinolene,3,1,3,8,8,6,fast,short,vaping,no

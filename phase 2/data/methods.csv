@@ -1,0 +1,6 @@
+method,onset,duration,intensity,dose_control,caution,description
+smoking,fast,short,medium,medium,May irritate lungs,Fast onset and short duration
+vaping,fast,short,medium,medium,May irritate lungs,Quick effects without combustion
+edible,slow,long,strong,low,Delayed onset,Long-lasting effects
+tincture,medium,medium,medium,high,Varies by user,More controlled dosing
+topical,slow,medium,low,high,Localized effects,Used for targeted relief
